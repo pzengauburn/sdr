@@ -2,7 +2,7 @@
 
 This repository contains a collection of code and preprints for sufficient dimension reduction.
 
-- SIR-revisited: Sliced Inverse regression revisited: When the number of predictors grows proportionally with the sample size
+- [SIR-revisited](SIR-revisited/): Sliced Inverse regression revisited: When the number of predictors grows proportionally with the sample size
     * joint work with Hanwen Huang
     * arXiv (https://arxiv.org/abs/2611.15684)
 
