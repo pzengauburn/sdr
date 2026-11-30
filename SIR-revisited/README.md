@@ -10,6 +10,6 @@ Li (1991) introduced sliced inverse regression (SIR) as a dimension reduction me
 
 ## Reference 
 
-Peng Zeng and Hanwen Huang (2026). 
+Peng Zeng and Hanwen Huang (2026). \ 
 Sliced Inverse Regression Revisited: When the Number of Predictors Grows Proportionally With the Sample Size.
 - arXiv (https://arxiv.org/abs/2611.15684)
